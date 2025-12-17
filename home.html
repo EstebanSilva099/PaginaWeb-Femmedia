@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Femmedia | Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles-home.css">
+</head>
+<body>
+  <div id="home" class="page">
+    <nav class="navbar navbar-expand-md sticky-top glass-nav navbar-light">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-brand" href="#inicio">Femmedia</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navMain">
+          <div class="navbar-nav gap-3">
+            <a class="nav-link active" aria-current="page" href="#inicio">Home</a>
+            <a class="nav-link" href="#quienes">Quiénes somos</a>
+            <a class="nav-link" href="#info">Información</a>
+            <a class="nav-link" href="contacto.html">Contacto</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero position-relative" id="inicio">
+      <div class="hero-blob"></div>
+      <div class="hero-dust"></div>
+      <div class="container-fluid h-100 d-flex flex-column flex-lg-row justify-content-center align-items-start align-items-lg-center px-4 px-lg-5 hero-layout">
+        <div class="hero-left d-flex flex-column">
+          <img src="imagenes/Logo largo positivo.png" alt="Femmedia logo" class="hero-logo-long">
+          <img src="imagenes/Logo corto positivo.png" alt="Femmedia símbolo FM" class="hero-logo-short">
+          <p class="lead text-brand fw-semibold hero-tagline">Mujeres, medios y seguridad</p>
+        </div>
+        <div class="hero-partners">
+          <img src="imagenes/Logo UNESCO.png" alt="Logo UNESCO" class="partner-img">
+          <img src="imagenes/Logo USFQ Blanco.png" alt="Logo USFQ" class="partner-img">
+          <img src="imagenes/Logo IPDC.png" alt="Logo IPDC" class="partner-img">
+          <img src="imagenes/OIME.png" alt="Logo OIME" class="partner-img">
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="py-5 position-relative overflow-hidden" id="quienes">
+        <div class="bg-overlay"></div>
+        <div class="container position-relative">
+          <div class="row align-items-center gy-4">
+            <div class="col-lg-6">
+              <h2 class="display-5 fw-bold text-brand mb-4">¿Quiénes somos?</h2>
+              <p class="fs-5 lh-lg text-dark">
+                Femmedia es un proyecto colaborativo entre USFQ, OIME y UNESCO. Investiga y visibiliza las
+                condiciones laborales, desigualdades y violencias que enfrentan las mujeres periodistas en Ecuador.
+              </p>
+              <p class="fs-5 lh-lg text-dark">
+                La USFQ y OIME trabajan en el proyecto de cifras violetas sobre la seguridad y condiciones laborales
+                de las mujeres periodistas con el aval de la UNESCO.
+              </p>
+            </div>
+            <div class="col-lg-6">
+              <div class="card about-card border-0 shadow-lg p-0 overflow-hidden">
+                <video class="about-video" controls preload="metadata" poster="imagenes/PortadaFM.png">
+                  <source src="imagenes/Video resumen Femmedia.mp4" type="video/mp4">
+                  Tu navegador no soporta video HTML5.
+                </video>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-5 info-section position-relative overflow-hidden" id="info">
+        <div class="info-blob"></div>
+        <div class="container position-relative">
+          <div class="info-grid">
+            <div class="info-visual">
+              <div class="shadow-lg info-frame p-2">
+                <img src="imagenes/Femmedia artes 1.png" alt="Femmedia arte" class="info-image">
+              </div>
+            </div>
+            <div class="info-actions">
+              <a class="btn info-nav" href="portafolio.html">Portafolio</a>
+              <a class="btn info-nav" href="recursos.html">Recursos</a>
+              <a class="btn info-nav" href="servicios.html">Servicios</a>
+              <a class="btn info-nav" href="contacto.html">Contactanos</a>
+            </div>
+          </div>
+          <div class="d-flex align-items-center gap-3 mt-4 flex-wrap social-strip info-social-bar" id="contacto">
+            <div class="d-flex align-items-center gap-3">
+              <a class="icon-btn" href="https://www.youtube.com/@oimeecuador4789"><i class="bi bi-play-btn-fill"></i></a>
+              <a class="icon-btn" href="https://www.instagram.com/oime_ecuador/"><i class="bi bi-instagram"></i></a>
+              <a class="icon-btn" href="#"><i class="bi bi-envelope"></i></a>
+              <a class="icon-btn" href="https://www.tiktok.com/@oime_ecuador"><i class="bi bi-tiktok"></i></a>
+            </div>
+            <div class="ms-auto text-end">
+              <span class="fw-semibold text-brand">Visitanos en nuestras redes sociales</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="py-4 text-center text-muted small">
+      <div class="container">
+        <p class="mb-0">Femmedia • Mujeres, medios y seguridad</p>
+      </div>
+    </footer>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

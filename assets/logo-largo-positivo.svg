@@ -1,0 +1,8 @@
+<svg width="520" height="160" viewBox="0 0 520 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .word { font-family: 'Poppins', Arial, sans-serif; font-weight: 700; font-size: 72px; }
+  </style>
+  <text class="word" x="30" y="110" fill="#8E32B7">
+    Femmed<tspan fill="#F7E833">i</tspan>a
+  </text>
+</svg>

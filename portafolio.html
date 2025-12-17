@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Femmedia | Portafolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles-portafolio.css">
+</head>
+<body>
+  <div class="portfolio-page">
+    <nav class="recursos-nav">
+      <div class="nav-container">
+        <a class="brand" href="home.html">Femmedia</a>
+        <div class="nav-links">
+          <a href="home.html#inicio">Home</a>
+          <a href="home.html#quienes">Quienes somos</a>
+          <a href="home.html#info">Información</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="portfolio-main">
+      <div class="bg-wave bg-wave-left"></div>
+      <div class="bg-wave bg-wave-right"></div>
+
+      <section class="hero-portfolio">
+        <div class="hero-content">
+          <div class="hero-logo">
+            <img src="imagenes/Logo corto negativo.png" alt="Femmedia logo">
+          </div>
+          <p class="hero-question">
+            ¿A qué tipo de <strong>riesgos</strong> crees que están expuestas <strong>las mujeres periodistas</strong> y sobre los cuales se requiere <strong>protección</strong>?
+          </p>
+          <p class="hero-sub">Explora entrevistas y testimonios que visibilizan desafíos y aprendizajes.</p>
+        </div>
+      </section>
+
+      <section class="ruleta-section">
+        <div class="ruleta-header">
+          <h3><strong>Ruleta de entrevistas</strong></h3>
+          <p>Gira y descubre un nuevo testimonio con su video.</p>
+        </div>
+        <div class="ruleta-controls">
+          <button class="menu-btn" id="menuToggle" type="button">☰ Lista</button>
+          <div class="jump-group">
+            <input type="number" id="jumpInput" min="1" placeholder="#">
+            <button class="ruleta-button small" id="jumpBtn" type="button">Ir</button>
+          </div>
+          <div class="ruleta-menu" id="ruletaMenu"></div>
+        </div>
+        <div class="ruleta-grid">
+          <div class="ruleta-visual">
+            <div class="ruleta-pointer">▲</div>
+            <div class="ruleta-wheel" id="ruletaWheel">
+              <div class="wheel-center" id="wheelCenter">1</div>
+            </div>
+            <div class="spin-actions">
+              <div class="spin-arrow" id="spinArrow">↻</div>
+              <button class="ruleta-button" id="spinBtn" type="button">Girar ruleta</button>
+            </div>
+          </div>
+          <div class="ruleta-content">
+            <div class="ruleta-desc-wrap">
+              <h4 class="ruleta-title" id="ruletaTitle">Video 1</h4>
+              <p class="ruleta-desc" id="ruletaDesc">Cargando testimonio...</p>
+            </div>
+            <div class="ruleta-arrow">↷</div>
+            <div class="ruleta-video">
+              <iframe id="ruletaVideo" src="" title="Video de entrevista" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <button class="desc-toggle" id="descToggle" type="button">Descripción</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-portfolio">
+        <p class="cta-text">Mira qué te puede ayudar y alzar tu vóz</p>
+        <a class="cta-button" href="servicios.html">Ir a servicios</a>
+      </section>
+    </main>
+
+    <footer class="recursos-footer">
+      <div class="footer-nav">
+        <a href="recursos.html">Recursos</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const videosData = [
+      'https://www.youtube.com/watch?v=QjSX3uI6ojI',
+      'https://www.youtube.com/watch?v=ibE5ffsPl2M',
+      'https://www.youtube.com/watch?v=Tb0P9PArfHk',
+      'https://www.youtube.com/watch?v=FxG9G6nvX6Q',
+      'https://www.youtube.com/watch?v=mi4Ks7K7rbo',
+      'https://www.youtube.com/watch?v=GfYEfq9QT30',
+      'https://www.youtube.com/watch?v=dvcJ6cE72Bo',
+      'https://www.youtube.com/watch?v=75PmHxaL7YY&pp=0gcJCTwKAYcqIYzv',
+      'https://www.youtube.com/watch?v=RCVSgzCf8Z4',
+      'https://www.youtube.com/watch?v=483TKX7D6hA',
+      'https://www.youtube.com/watch?v=8fkFc-euIP0',
+      'https://www.youtube.com/watch?v=tNXvfUwfSiU',
+      'https://www.youtube.com/watch?v=4M-skVo5Yjg',
+      'https://www.youtube.com/watch?v=VUhnS1vt4UQ',
+      'https://www.youtube.com/watch?v=ts_sZgrgzSE',
+      'https://www.youtube.com/watch?v=52fMlUEIXVw',
+      'https://www.youtube.com/watch?v=j_7XEvHE1qk',
+      'https://www.youtube.com/watch?v=6FtAFzc4HzU&pp=0gcJCTwKAYcqIYzv',
+      'https://www.youtube.com/watch?v=wupWZr_ZT7s',
+      'https://www.youtube.com/watch?v=iZ0mip2Ft_A',
+      'https://www.youtube.com/watch?v=Cknn90JMFXo',
+      'https://www.youtube.com/watch?v=z1ANy36cW64',
+      'https://www.youtube.com/watch?v=s7Evxlf79pc',
+      'https://www.youtube.com/watch?v=8NkeWS_4erI',
+      'https://www.youtube.com/watch?v=oDpOqQHQcOs',
+      'https://www.youtube.com/watch?v=FoOotNt7iTo',
+      'https://www.youtube.com/watch?v=ajY0M4FQy7k',
+      'https://www.youtube.com/watch?v=PF3rDXNxVkY',
+      'https://www.youtube.com/watch?v=ttehkkohbGo',
+      'https://www.youtube.com/watch?v=BrRfZ7Woey4',
+      'https://www.youtube.com/watch?v=IV5DmBrRSNY',
+      'https://www.youtube.com/watch?v=EMYc1gEEZzc&pp=0gcJCTwKAYcqIYzv',
+      'https://www.youtube.com/watch?v=O9FMPTWR3LQ&pp=0gcJCTwKAYcqIYzv',
+      'https://www.youtube.com/watch?v=CzzA3oWHEEo',
+      'https://www.youtube.com/watch?v=vPP_-emTI_A&pp=0gcJCTwKAYcqIYzv',
+      'https://www.youtube.com/watch?v=ZVeKtcz1KxA',
+      'https://www.youtube.com/watch?v=uSQZotknGCs',
+      'https://www.youtube.com/watch?v=cFAbHmR2ENI',
+      'https://www.youtube.com/watch?v=HoH6yQztBXQ',
+      'https://www.youtube.com/watch?v=CfYpjSOkLwE',
+      'https://www.youtube.com/watch?v=HDV_zSun0X8',
+      'https://www.youtube.com/watch?v=3lB6tsd7Bog',
+      'https://www.youtube.com/watch?v=efZTKGiSGLE&pp=0gcJCTwKAYcqIYzv',
+      'https://www.youtube.com/watch?v=XxBagejkMZc',
+      'https://www.youtube.com/watch?v=6wGk_NEGfjA',
+      'https://www.youtube.com/watch?v=Kum4hXOoCis',
+      'https://www.youtube.com/watch?v=DVrAxz_6--A'
+    ];
+    const videoTitles = [
+      'Conferencia Internacional de Comunicación y Tecnologías Aplicadas Cuenca (Ecuador) ICOMTA\'22',
+      'ICOMTA\'22 - Cómo subir tu artículo',
+      '#ECUADOR #POSPANDEMIA : OIME resume ¿Estamos listos para dejar la mascarilla?',
+      '#PeriodismoDigital e introducción al #FactChecking: parte 1',
+      '#PeriodismoDigital e introducción al #FactChecking: parte 2',
+      '#PeriodismoDigital e introducción al #FactChecking: parte 3',
+      '#ECUADOR #POSPANDEMIA : OIME resume ¿volverá a reactivarse el Turismo?',
+      '#PeriodismoCientífico: parte 1 - Tania Orbe',
+      '#PeriodismoCientífico: parte 2 - Tania Orbe',
+      'INTRACOM - Llamado a investigadores y comunicadores',
+      'Tips de lenguaje multimedia: ¿Qué comunicar y cómo divulgar lo que se investiga?',
+      '#CINCOMA24 - Ecosistema de información en el mundo hispanohablante',
+      '#CINCOMA24 - Campañas de desinformación en el Ecuador y el mundo',
+      '#CINCOMA24 - Desinformación en el contexto geopolítico',
+      'Indicadores sensibles al género de la Unesco en Ecuador',
+      '#violenciadigital contra mujeres: Desinformación, IA y odio en redes | #DivúlgaloTodo',
+      'Chatbots, medios inauténticos, polarización: ¿Cuál es el futuro de la democracia? | #DivúlgaloTodo',
+      'Desinformación, institucionalidad, Constitución: ¿Hacia dónde va Ecuador? | #DivúlgaloTodo',
+      'Medios públicos en la era de la IA y el populismo. ¿Informar o influir? | #DivúlgaloTodo',
+      'Trata de personas: De la desinformación a los DD.HH. y el género | #DivúlgaloTodo',
+      'Consultas y referendos: lo nuevo, lo viejo, lo reciclado | #DivúlgaloTodo',
+      '¿Cuánto cuesta la desinformación en campaña? El uso de la IA en elecciones | #DivúlgaloTodo',
+      'Desinformación y mercado laboral en tiempos de despidos | #DivúlgaloTodo',
+      'Fenmedia Alisson López - Guayaquil, Guayas',
+      'Fenmedia Allison Sánchez - Guayaquil, Guayas',
+      'Femmedia Isai Castrillón - Guayaquil, Guayas.',
+      'Fenmedia Aranzha Matamoros - Machala, El Oro',
+      'Fenmedia Kristel Loja - Machala, El Oro',
+      'Femmedia Robert Enrique - Machala, El Oro',
+      'Fenmedia Irania Angamarca - Loja, Loja',
+      'Fenmedia Rebeca Valarezo - Loja, Loja',
+      'Fenmedia Ricardo Yunga - Loja, Loja',
+      'Fenmedia Leyeska Méndez - Loja, Loja',
+      'Femmedia Johanna Moreno - Loja, Loja',
+      'Fenmedia Johanna Moreno - Loja, Loja',
+      'Fenmedia Jorge Vanegas - Loja, Loja',
+      'Maria Jose Saritama - Loja, Loja',
+      'Fenmedia Andrea Leon - Loja, Loja',
+      'Fenmedia Nancy Fernandez - Cuenca, Azuay',
+      'Fenmedia Justin Mendez - Cuenca, Azuay',
+      'Fenmedia Juan Pablo Cáceres - Cuencua, Azuay',
+      'Fenmedia Domenica Najera - Cuenca, Azuay',
+      'Fenmedia Doménica Guiracocho - Cuenca, Azuay',
+      'Fenmedia Ismael Yupa - Cuenca, Azuay',
+      'Fenmedia Fernanda Revelo - Quito, Pichincha',
+      'Fenmedia Brandon Garcés - Quito, Pichincha',
+      'Fenmedia Gema Cobeña - Guayaquil, Guayas',
+      'Fenmedia Tanya Zambrano - Guayaquil, Guayas',
+      'Tablero político: El rol de la desinformación en el referéndum y la consulta 2025 Ec|#DivúlgaloTodo'
+    ];
+
+    const ruletaWheel = document.getElementById('ruletaWheel');
+    const ruletaDesc = document.getElementById('ruletaDesc');
+    const ruletaTitle = document.getElementById('ruletaTitle');
+    const ruletaVideo = document.getElementById('ruletaVideo');
+    const wheelCenter = document.getElementById('wheelCenter');
+    const spinBtn = document.getElementById('spinBtn');
+    const spinArrow = document.getElementById('spinArrow');
+    const descToggle = document.getElementById('descToggle');
+    const page = document.querySelector('.portfolio-page');
+    const menuToggle = document.getElementById('menuToggle');
+    const ruletaMenu = document.getElementById('ruletaMenu');
+    const jumpInput = document.getElementById('jumpInput');
+    const jumpBtn = document.getElementById('jumpBtn');
+
+    let currentIndex = 0;
+    let spinCount = 0;
+
+    const getYoutubeId = (url) => {
+      try {
+        const m = url.match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{11})/);
+        if (m && m[1]) return m[1];
+        const m2 = url.match(/([A-Za-z0-9_-]{11})(?:\?|$)/);
+        if (m2 && m2[1]) return m2[1];
+      } catch (e) { /* ignore */ }
+      return null;
+    };
+
+    const validVideos = videosData
+      .map((url, i) => ({ url, id: getYoutubeId(url), idx: i + 1 }))
+      .filter(v => v.id);
+
+    const fetchTitle = (idx, url) => {
+      return videoTitles[idx] || url;
+    };
+
+    const setVideo = async (idx) => {
+      const item = validVideos[idx];
+      wheelCenter.textContent = item.idx;
+      ruletaTitle.innerHTML = `<strong>Video ${item.idx}</strong>`;
+      const title = fetchTitle(idx, item.url);
+      ruletaDesc.textContent = title;
+      ruletaVideo.src = `https://www.youtube.com/embed/${item.id}?rel=0`;
+    };
+
+    const buildMenu = () => {
+      ruletaMenu.innerHTML = validVideos
+        .map(v => {
+          const title = videoTitles[v.idx - 1] || v.url;
+          return `<button class="menu-item" data-idx="${v.idx - 1}"><strong>${v.idx}.</strong> ${title}</button>`;
+        })
+        .join('');
+      ruletaMenu.querySelectorAll('.menu-item').forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentIndex = parseInt(btn.dataset.idx, 10);
+          setVideo(currentIndex);
+          page.classList.add('invert-colors');
+          setTimeout(() => page.classList.remove('invert-colors'), 600);
+        });
+      });
+    };
+
+    const spin = () => {
+      if (!validVideos.length) return;
+      currentIndex = (currentIndex + 1) % validVideos.length;
+      setVideo(currentIndex);
+      wheelCenter.textContent = validVideos[currentIndex].idx;
+      ruletaWheel.classList.add('spinning');
+      page.classList.add('invert-colors');
+      setTimeout(() => {
+        page.classList.remove('invert-colors');
+        ruletaWheel.classList.remove('spinning');
+      }, 600);
+    };
+
+    const jumpTo = () => {
+      const n = parseInt(jumpInput.value, 10);
+      if (!n || n < 1 || n > validVideos.length) return;
+      currentIndex = n - 1;
+      setVideo(currentIndex);
+      wheelCenter.textContent = validVideos[currentIndex].idx;
+      page.classList.add('invert-colors');
+      setTimeout(() => page.classList.remove('invert-colors'), 600);
+    };
+
+    menuToggle.addEventListener('click', () => {
+      ruletaMenu.classList.toggle('show');
+    });
+    spinBtn.addEventListener('click', spin);
+    spinArrow.addEventListener('click', spin);
+    jumpBtn.addEventListener('click', jumpTo);
+    jumpInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') jumpTo();
+    });
+    descToggle.addEventListener('click', () => {
+      ruletaDesc.classList.toggle('hide');
+    });
+
+    if (validVideos.length) {
+      buildMenu();
+      setVideo(currentIndex);
+    } else {
+      ruletaDesc.textContent = 'No hay videos válidos.';
+    }
+  </script>
+</body>
+</html>

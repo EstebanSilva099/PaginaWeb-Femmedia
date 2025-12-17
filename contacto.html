@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Femmedia | Contacto</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles-contacto.css">
+</head>
+<body>
+  <div class="contact-page">
+    <nav class="contact-nav">
+      <div class="nav-container">
+        <a class="brand" href="home.html">Femmedia</a>
+        <div class="nav-links">
+          <a href="home.html#inicio">Home</a>
+          <a href="home.html#quienes">Quienes somos</a>
+          <a href="home.html#info">Informacion</a>
+          <a href="contacto.html" class="active">Contacto</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="contact-main">
+      <div class="bg-shape shape-a"></div>
+      <div class="bg-shape shape-b"></div>
+      <div class="contact-container">
+        <div class="contact-grid">
+          <div class="contact-media">
+            <img src="imagenes/Femmedia artes.jpg" alt="Portada Femmedia" class="contact-photo">
+            <div class="social-block">
+              <p class="social-title">Redes Sociales</p>
+              <div class="social-icons">
+                <a class="icon-btn" href="https://www.youtube.com/@oimeecuador4789"><i class="bi bi-play-btn-fill"></i></a>
+                <a class="icon-btn" href="https://www.instagram.com/oime_ecuador/"><i class="bi bi-instagram"></i></a>
+                <a class="icon-btn" href="#"><i class="bi bi-tiktok"></i></a>
+                <a class="icon-btn" href="https://www.tiktok.com/@oime_ecuador"><i class="bi bi-envelope"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <h2 class="form-title">Escríbenos</h2>
+            <form class="contact-form">
+              <label class="contact-label" for="nombre">Nombre</label>
+              <input class="contact-input" type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+              <label class="contact-label" for="apellido">Apellido</label>
+              <input class="contact-input" type="text" id="apellido" name="apellido" placeholder="Tu apellido" required>
+
+              <label class="contact-label" for="mail">Mail</label>
+              <input class="contact-input" type="email" id="mail" name="mail" placeholder="tu@correo.com" required>
+
+              <label class="contact-label" for="mensaje">Descripción</label>
+              <textarea class="contact-textarea" id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos en qué te podemos ayudar" required></textarea>
+
+              <button class="contact-submit" type="submit">Enviar</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="contact-bottom">
+      <div class="bottom-nav">
+        <a href="portafolio.html">Portafolio</a>
+        <a href="recursos.html">Recursos</a>
+        <a href="servicios.html">Servicios</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

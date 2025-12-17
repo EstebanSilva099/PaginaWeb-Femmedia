@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Femmedia | Recursos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles-recursos.css">
+</head>
+<body>
+  <div class="recursos-page">
+    <nav class="recursos-nav">
+      <div class="nav-container">
+        <a class="brand" href="home.html">Femmedia</a>
+        <div class="nav-links">
+          <a href="home.html#inicio">Home</a>
+          <a href="home.html#quienes">Quienes somos</a>
+          <a href="home.html#info">Información</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="recursos-main">
+      <div class="bg-wave bg-wave-left"></div>
+      <div class="bg-wave bg-wave-right"></div>
+
+      <div class="recursos-container">
+        <header class="recursos-header">
+          <h1><strong>Recursos</strong></h1>
+          <p>
+            La USFQ y OIME trabajan en el proyecto de cifras violetas sobre la seguridad y condiciones laborales de las mujeres periodistas con el aval de la UNESCO.
+          </p>
+        </header>
+
+         <section class="agresiones-section">
+          <div class="agresiones-card">
+            <div class="agresiones-left">
+              <h2><strong>Agresiones en el mundo y el Ecuador</strong></h2>
+              <p class="agresiones-lead">Panorama 2024 y la situación de mujeres periodistas.</p>
+              <div class="agresiones-block">
+                <p class="agresiones-kicker">Año 2024</p>
+                <ul class="agresiones-list">
+                  <li>54 periodistas asesinados</li>
+                  <li>550 periodistas encarcelados</li>
+                  <li>55 periodistas secuestrados</li>
+                  <li>95 periodistas desaparecidos</li>
+                </ul>
+              </div>
+              <div class="agresiones-block">
+                <p class="agresiones-kicker">Mujeres periodistas</p>
+                <ul class="agresiones-list">
+                  <li>14 periodistas asesinadas entre 2020 y 2021</li>
+                  <li>73 periodistas encarceladas en 2023</li>
+                </ul>
+              </div>
+              <p class="agresiones-footnote">Fuentes: RSF y Fundamedios</p>
+            </div>
+            <div class="agresiones-right">
+              <div class="agresiones-figure">
+                <span class="agresiones-figure-number">54</span>
+                <span class="agresiones-figure-text">periodistas asesinados</span>
+                <span class="agresiones-figure-caption">en el ejercicio de su trabajo o debido a él</span>
+                <ul>
+                  <li>51 periodistas profesionales</li>
+                  <li>1 periodista no profesional</li>
+                  <li>2 trabajadores de medios</li>
+                </ul>
+              </div>
+              <div class="agresiones-logos">
+                <img src="imagenes/Logo periodismo USFQ.png" alt="USFQ Periodismo">
+                <img src="imagenes/OIME.png" alt="OIME">
+                <img src="imagenes/Logo UNESCO.png" alt="UNESCO">
+                <img src="imagenes/Logo IPDC.png" alt="IPDC">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="libertad-section">
+          <div class="libertad-card">
+            <div class="libertad-logo">
+              <img src="imagenes/Logo corto negativo.png" alt="Femmedia logo">
+            </div>
+            <h2>¿Por qué es importante cuidar la libertad de expresión?</h2>
+            <p class="libertad-text">
+              La importancia de la libertad de expresión trasciende fronteras y es reconocida por organismos internacionales
+              como un <strong>pilar esencial</strong> de las <strong>sociedades democráticas</strong>.
+              <em>La Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos (OHCHR)</em>.
+            </p>
+            <p class="libertad-foot">Fuente: Ecuador Chequea</p>
+          </div>
+        </section>
+
+        <section class="recursos-text">
+          <h2><strong>Cobertura geográfica nacional y alcance territorial del estudio</strong></h2>
+          <p>
+            El estudio Periodismo en Violeta tuvo un alcance nacional, con participación de mujeres periodistas provenientes de 22 de las 24 provincias del Ecuador, lo que permite una lectura amplia y diversa de las condiciones laborales y de inseguridad en distintos contextos territoriales, sociales y mediáticos del país.
+          </p>
+          <p>
+            Las provincias cubiertas se organizaron de acuerdo con la planificación zonal del Ecuador, lo que permitió analizar diferencias regionales y desigualdades estructurales desde una perspectiva territorial.
+          </p>
+          <h2><strong>Mapa de datos Provinciales</strong></h2>
+        </section>
+
+        <section class="map-section">
+          <div class="map-wrapper">
+            <div id="map" class="ecuador-map" aria-label="Mapa de provincias de Ecuador"></div>
+          </div>
+          <div class="map-status" id="mapStatus">Pasa el cursor para ver provincia y alertas.</div>
+        </section>
+
+        <section class="zonas-section">
+          <div class="zonas-header">
+            <h2><strong>Zonas de hallazgos</strong></h2>
+            <span>Haz clic en cada zona para ver detalles</span>
+          </div>
+          <div class="zonas-grid">
+            <details class="zona-card">
+              <summary><span class="zona-chip">1</span>Esmeraldas – Imbabura – Carchi – Sucumbíos</summary>
+              <p class="zona-provincias">Alta presencia de periodistas en contextos de frontera.</p>
+              <ul>
+                <li>Coberturas asociadas a violencia, crimen organizado y conflictividad social.</li>
+                <li>Mayor exposición a riesgos físicos y amenazas directas.</li>
+                <li>Testimonios sobre violencia de género, precariedad laboral y falta de respaldo institucional.</li>
+              </ul>
+            </details>
+            <details class="zona-card">
+              <summary><span class="zona-chip">2</span>Pichincha – Napo – Orellana</summary>
+              <p class="zona-provincias">Pichincha concentró el mayor porcentaje de participantes.</p>
+              <ul>
+                <li>Alta presencia de medios nacionales, digitales y alternativos.</li>
+                <li>Persisten brechas de género en cargos directivos, violencia digital y sobrecarga laboral.</li>
+                <li>En Napo y Orellana: periodismo comunitario, dificultades de acceso a seguridad social y condiciones informales.</li>
+              </ul>
+            </details>
+            <details class="zona-card">
+              <summary><span class="zona-chip">3</span>Cotopaxi – Chimborazo – Tungurahua – Pastaza</summary>
+              <p class="zona-provincias">Participación en medios locales y regionales.</p>
+              <ul>
+                <li>Presencia de mujeres periodistas indígenas y rurales.</li>
+                <li>Intersección de género, etnia y territorio.</li>
+                <li>Limitaciones en acceso a protocolos de seguridad, salud mental y estabilidad laboral.</li>
+              </ul>
+            </details>
+            <details class="zona-card">
+              <summary><span class="zona-chip">4</span>Manabí – Santo Domingo de los Tsáchilas</summary>
+              <p class="zona-provincias">Contexto de violencia estructural y criminalidad.</p>
+              <ul>
+                <li>Coberturas de alto riesgo: crónica roja, protestas y política local.</li>
+                <li>Relatos de agresiones presenciales y amenazas.</li>
+                <li>Escaso acompañamiento de los medios en coberturas peligrosas.</li>
+              </ul>
+            </details>
+            <details class="zona-card">
+              <summary><span class="zona-chip">5</span>Santa Elena – Guayas – Bolívar – Los Ríos – Galápagos</summary>
+              <p class="zona-provincias">Guayas con alta concentración de periodistas mujeres y medios privados/digitales.</p>
+              <ul>
+                <li>Reportes de violencia simbólica, acoso laboral y discriminación por edad/maternidad.</li>
+                <li>En Galápagos y Bolívar: medios pequeños, trabajo multifuncional e informalidad persistente.</li>
+              </ul>
+            </details>
+            <details class="zona-card">
+              <summary><span class="zona-chip">6</span>El Oro – Loja – Zamora Chinchipe</summary>
+              <p class="zona-provincias">Zonas de frontera sur.</p>
+              <ul>
+                <li>Falta de contratos y pagos por factura.</li>
+                <li>Escasa afiliación a seguridad social.</li>
+                <li>Mayor dependencia del trabajo freelance e independiente.</li>
+              </ul>
+            </details>
+            <details class="zona-card">
+              <summary><span class="zona-chip">7</span>Cantones de Guayaquil, Samborondón y Durán</summary>
+              <p class="zona-provincias">Coberturas asociadas a crimen organizado y violencia urbana.</p>
+              <ul>
+                <li>Alto nivel de riesgo en el ejercicio periodístico.</li>
+                <li>Amenazas directas, seguimiento digital y autocensura como protección.</li>
+              </ul>
+            </details>
+            <details class="zona-card">
+              <summary><span class="zona-chip">8</span>Distrito Metropolitano de Quito</summary>
+              <p class="zona-provincias">Alta concentración de medios nacionales, públicos y privados.</p>
+              <ul>
+                <li>Mayor presencia de mujeres periodistas con estudios de cuarto nivel.</li>
+                <li>Persistencia del “techo de cristal”: baja representación en direcciones editoriales y espacios de decisión.</li>
+              </ul>
+            </details>
+          </div>
+        </section>
+
+        <section class="cifras-section">
+          <div class="cifras-header">
+            <h2><strong>En cifras</strong></h2>
+            <p>Datos clave de la encuesta a periodistas.</p>
+          </div>
+          <div class="cifras-grid">
+            <details class="cifra-card">
+              <summary>
+                <img class="cifra-icon" src="imagenes/A1.png" alt="Precariedad laboral">
+                <div class="cifra-title"><span class="badge">01</span>Precariedad laboral</div>
+              </summary>
+              <p><span class="cifra-percent">57%</span> de mujeres y <span class="cifra-percent">52%</span> de hombres encuestados ejercen el periodismo <strong>sin relaci&oacute;n de dependencia</strong>.</p>
+              <p>El grupo LGBTIQ+ consultado tambi&eacute;n reporta mayoritariamente trabajos sin relaci&oacute;n de dependencia.</p>
+            </details>
+            <details class="cifra-card">
+              <summary>
+                <img class="cifra-icon" src="imagenes/A2.png" alt="Discriminaci&oacute;n de g&eacute;nero">
+                <div class="cifra-title"><span class="badge">02</span>Discriminaci&oacute;n de g&eacute;nero</div>
+              </summary>
+              <p><span class="cifra-percent">43%</span> de mujeres encuestadas sufri&oacute; alg&uacute;n tipo de discriminaci&oacute;n en el medio donde labora o labor&oacute;.</p>
+              <p>Entre ellas: <strong>32%</strong> por edad y <strong>31%</strong> por g&eacute;nero.</p>
+              <p><strong>55%</strong> ha sido discriminada por sus <strong>fuentes de informaci&oacute;n</strong>, sobre todo por el tipo de medio.</p>
+            </details>
+            <details class="cifra-card">
+              <summary>
+                <img class="cifra-icon" src="imagenes/A3.png" alt="Seguridad y salud">
+                <div class="cifra-title"><span class="badge">03</span>Inseguridad y salud</div>
+              </summary>
+              <p><span class="cifra-percent">55%</span> ejerce sin relaci&oacute;n de dependencia; <span class="cifra-percent">44%</span> reporta agresiones presenciales, digitales o ambas.</p>
+              <p>De 168 mujeres encuestadas, solo <strong>1</strong> cuenta con un servicio de atenci&oacute;n en <strong>salud mental</strong> proporcionado por su empresa.</p>
+            </details>
+            <details class="cifra-card">
+              <summary>
+                <img class="cifra-icon" src="imagenes/A4.png" alt="Resultados de la encuesta">
+                <div class="cifra-title"><span class="badge">04</span>Resultados de encuestas</div>
+              </summary>
+              <p><span class="cifra-percent">55%</span> sufri&oacute; agresiones, amenazas o acosos de manera presencial.</p>
+              <p><span class="cifra-percent">33%</span> vivi&oacute; ataques o acoso sobre su cuerpo y vida sexual en su labor period&iacute;stica.</p>
+              <p>Estos ataques se dieron de forma presencial, digital o en ambas modalidades.</p>
+            </details>
+          </div>
+        </section>
+        <section class="diapo-section">
+          <div class="diapo-wrapper">
+            <img src="imagenes/DIAPO2.png" alt="Resultados destacados de la encuesta" />
+          </div>
+        </section>
+
+        <section class="brechas-section">
+          <div class="brecha-card">
+            <div class="brecha-media">
+              <img src="imagenes/A5.png" alt="Ilustración megáfono" />
+              <img class="brecha-num" src="imagenes/A6.png" alt="Número" />
+            </div>
+            <div class="brecha-text">
+              <span class="brecha-percent">76%</span>
+              <p>
+                de las periodistas encuestadas no han accedido a directivas en gremios tradicionales.
+                Entre quienes sí han accedido, un <strong>28%</strong> ha tenido alguna dificultad
+                relacionada con la edad, el género o la etnia, entre otros.
+              </p>
+              <span class="brecha-percent">58%</span>
+              <p>
+                de las periodistas encuestadas ha vivido algún tipo de <strong>discriminación</strong> al acceder a un trabajo.
+                De este porcentaje, el <strong>53%</strong> lo atribuye al género cruzado con edad, etnia/raza, clase social,
+                diversidad, discapacidad o maternidad.
+              </p>
+            </div>
+          </div>
+          <div class="brecha-card">
+            <div class="brecha-media">
+              <img src="imagenes/A14.png" alt="Ilustración embarazo" />
+              <img class="brecha-num" src="imagenes/A15.png" alt="Número" />
+            </div>
+            <div class="brecha-text">
+              <span class="brecha-percent">14%</span>
+              <p>
+                de las mujeres madres periodistas consultadas ha tenido alguna dificultad en el ejercicio profesional
+                por su condición de <strong>embarazo, parto, lactancia o postparto</strong>.
+              </p>
+              <span class="brecha-percent">43%</span>
+              <p>
+                ha sufrido <strong>acoso laboral</strong> para que renuncie o sea despedida.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="diapo-section">
+          <div class="diapo-wrapper">
+            <img src="imagenes/DIAPO3.png" alt="Seguridad, justicia, cronica roja" />
+          </div>
+        </section>
+         <section class="cta-portfolio">
+          <p class="cta-text">Comprueba y descubre nuestro contenido de entrevistas y testimonios en Portafolio</p>
+          <a class="cta-button" href="portafolio.html">Ir a Portafolio</a>
+        </section>
+      </div>
+    </main>
+
+    <footer class="recursos-footer">
+      <div class="footer-nav">
+        <a href="portafolio.html">Portafolio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="Cerrar pop up">&times;</button>
+      <h3 id="modalTitle">Provincia</h3>
+      <p id="modalBody">Datos de la provincia.</p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script>
+    // Asigna la descripción y número de alertas por provincia.
+    // Usa exactamente el nombre que trae el GeoJSON en properties.province
+    const provinceData = {
+      "Pichincha": "Alertas: Techo de cristal · Violencia digital · Sobrecarga laboral\nEstado:\nEs la provincia con mayor participación en el estudio y mayor concentración de medios nacionales. Aunque existe un alto nivel de formación académica, persiste una baja representación de mujeres en cargos directivos, así como violencia digital, discriminación por maternidad y sobrecarga de trabajo.",
+      "Guayas": "Alertas: Inseguridad urbana · Acoso laboral · Violencia simbólica\nEstado:\nContexto de alta violencia e inseguridad. Las periodistas enfrentan amenazas, coberturas de alto riesgo y precarización laboral. Se reportan prácticas discriminatorias en redacciones y dificultades para acceder a protección institucional.",
+      "Esmeraldas": "Alertas: Riesgo físico · Criminalidad · Falta de protección\nEstado:\nProvincia fronteriza con fuerte presencia de violencia estructural. Las periodistas trabajan en condiciones de alto riesgo, con escaso respaldo de los medios y limitadas medidas de seguridad durante coberturas sensibles.",
+      "Imbabura": "Alertas: Precariedad laboral · Exclusión gremial\nEstado:\nPredominan medios locales y comunitarios. Se evidencian contratos informales, baja afiliación a la seguridad social y escasa presencia de mujeres en espacios de representación gremial.",
+      "Carchi": "Alertas: Vulnerabilidad fronteriza · Aislamiento profesional\nEstado:\nLas periodistas enfrentan riesgos asociados a dinámicas de frontera y limitadas oportunidades laborales. El ejercicio periodístico se realiza con pocos recursos y mínima protección institucional.",
+      "Cotopaxi": "Alertas: Discriminación interseccional · Barreras de acceso\nEstado:\nLas periodistas, especialmente indígenas y jóvenes, enfrentan exclusión laboral, estereotipos de género y pocas oportunidades de crecimiento profesional.",
+      "Chimborazo": "Alertas: Estereotipos de género · Invisibilización\nEstado:\nPersisten roles tradicionales asignados a las mujeres periodistas. Se reporta subvaloración profesional y limitaciones para acceder a coberturas relevantes.",
+      "Bolívar": "Alertas: Informalidad · Aislamiento profesional\nEstado:\nMedios pequeños y limitadas oportunidades laborales. Se reporta trabajo sin contrato y dependencia de ingresos inestables.",
+      "Pastaza": "Alertas: Aislamiento territorial · Falta de recursos\nEstado:\nEjercicio periodístico condicionado por el territorio. Se evidencian carencias en infraestructura, protección y acceso a redes de apoyo profesional.",
+      "Morona Santiago": "Alertas: Aislamiento · Informalidad laboral · Falta de protocolos y protección institucional\nEstado:\nEl ejercicio periodístico se desarrolla en un contexto de aislamiento territorial y medios con recursos limitados; las mujeres periodistas enfrentan informalidad laboral, falta de protocolos de seguridad y escaso respaldo institucional, lo que incrementa su vulnerabilidad profesional.",
+      "Zamora Chinchipe": "Alertas: Aislamiento · Falta de protección\nEstado:\nEjercicio periodístico en condiciones de baja institucionalidad, con escaso acceso a protocolos y redes de apoyo.",
+      "Sucumbíos": "Alertas: Violencia territorial · Riesgo extremo · Autocensura\nEstado:\nUna de las provincias con mayores riesgos para el ejercicio periodístico. Las amenazas y el contexto de criminalidad generan autocensura y limitan la cobertura de temas sensibles.",
+      "Napo": "Alertas: Informalidad · Falta de contratos\nEstado:\nPredomina el periodismo local y comunitario. Las mujeres periodistas trabajan mayoritariamente sin contratos formales ni acceso a seguridad social, con baja estabilidad laboral.",
+      "Orellana": "Alertas: Aislamiento · Falta de protocolos\nEstado:\nContexto marcado por lejanía institucional. Se reporta ausencia de protocolos de seguridad y escasa capacitación para coberturas de riesgo.",
+      "Santo Domingo de los Tsáchilas": "Alertas: Crimen organizado · Riesgo en calle\nEstado:\nLas coberturas de seguridad y política local exponen a las periodistas a agresiones, con poca protección por parte de los medios.",
+      "El Oro": "Alertas: Informalidad · Frontera sur\nEstado:\nCondiciones laborales frágiles y alta dependencia del trabajo freelance. Se reporta escasa afiliación a la seguridad social.",
+      "Los Ríos": "Alertas: Violencia local · Falta de seguridad\nEstado:\nContexto de inseguridad creciente. Las periodistas trabajan con recursos limitados y sin protocolos claros para coberturas de riesgo.",
+      "Manabí": "Alertas: Violencia estructural · Coberturas de riesgo\nEstado:\nProvincia marcada por violencia y conflictividad social. Las periodistas reportan amenazas presenciales y escaso apoyo durante coberturas peligrosas.",
+      "Azuay": "Alertas:Precarización laboral · Violencia simbólica y estereotipos de género · Baja representatividad en cargos de decisión\nEstado:\nLas mujeres periodistas presentan altos niveles de formación y participación en medios locales y digitales; sin embargo, persisten la precarización laboral, estereotipos de género y una baja presencia en cargos de decisión, lo que limita su desarrollo profesional.",
+      "Santa Elena": "Alertas: Precarización · Multifuncionalidad\nEstado:\nLas periodistas suelen cumplir múltiples roles dentro de los medios, con bajos salarios y escasa estabilidad laboral.",
+      "Cañar": "Estado:\nNo se levantó información debido a la imposibilidad de localizar gremios u organizaciones de mujeres periodistas durante el estudio.",
+      "Loja": "Alertas: Discriminación por género · Baja representatividad\nEstado:\nPersisten barreras para el acceso a cargos de decisión y estereotipos que limitan el desarrollo profesional de las mujeres periodistas.",
+      "Tungurahua": "Alertas: Inestabilidad laboral · Falta de respaldo\nEstado:\nContexto de medios locales con recursos limitados. Las periodistas enfrentan inseguridad laboral y escaso acompañamiento institucional ante situaciones de riesgo."
+    };
+    const provinceAlerts = {
+      "Pichincha": 246,
+      "Guayas": 204,
+      "Manabí": 22,
+      "Los Ríos":22,
+      "Azuay": 11,
+      "Tungurahua": 31,
+      "El Oro":14,
+      "Cotopaxi":22,
+      "Imbabura":9,
+      "Carchi":1,
+      "Chimborazo":30,
+      "Bolívar":42,
+      "Pastaza":20,
+      "Morona Santiago":23,
+      "Zamora Chinchipe":3,
+      "Sucumbíos":16,
+      "Napo":7,
+      "Orellana":0,
+      "Santo Domingo de los Tsáchilas":8,
+      "Esmeraldas":12,
+      "Cañar":5,
+      "Santa Elena":4,
+      "Loja":28
+    };
+
+    const mapEl = document.getElementById('map');
+    const statusEl = document.getElementById('mapStatus');
+    const modal = document.getElementById('modalBackdrop');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalBody = document.getElementById('modalBody');
+    const modalClose = document.getElementById('modalClose');
+
+    const openModal = (provName, info) => {
+      modalTitle.textContent = provName;
+      modalBody.textContent = info;
+      modal.classList.add('show');
+    };
+    const closeModal = () => modal.classList.remove('show');
+    modalClose.addEventListener('click', closeModal);
+    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+    fetch('assets/provinces.geojson')
+      .then(res => res.json())
+      .then(geo => {
+        // Limpia el contenedor por si se recarga la vista
+        mapEl.innerHTML = '';
+        const width = mapEl.clientWidth || 1280;
+        const height = mapEl.clientHeight || 880;
+        const pad = 6;
+
+        // Normaliza geometrías mal formadas (ej. MultiPolygon plano en Guayas)
+        const normalizeGeometry = (feature) => {
+          const geom = feature.geometry;
+          const looksLikeFlatMultiPolygon = geom?.type === 'MultiPolygon'
+            && Array.isArray(geom.coordinates?.[0])
+            && Array.isArray(geom.coordinates[0]?.[0])
+            && typeof geom.coordinates[0][0]?.[0] === 'number';
+          if (looksLikeFlatMultiPolygon) {
+            return { ...feature, geometry: { type: 'Polygon', coordinates: geom.coordinates } };
+          }
+          return feature;
+        };
+
+        const svg = d3.select(mapEl)
+          .append('svg')
+          .attr('viewBox', `0 0 ${width} ${height}`)
+          .attr('preserveAspectRatio', 'xMidYMid meet');
+
+        // Dejar solo el territorio continental (excluye Galápagos)
+        const continental = {
+          ...geo,
+          features: geo.features
+            .map(normalizeGeometry)
+            .filter(f => {
+              const n = (f.properties.province || f.properties.name || f.properties.dpa_despro || '').toLowerCase();
+              return !n.includes('gal'); // excluye Galapagos
+            })
+        };
+
+        const projection = d3.geoMercator()
+          .fitExtent([[pad, pad], [width - pad, height - pad]], continental);
+
+        const path = d3.geoPath(projection);
+        const layer = svg.append('g');
+
+        layer.selectAll('path')
+          .data(continental.features)
+          .join('path')
+          .attr('d', path)
+          .attr('class', 'province')
+          .attr('data-name', d => d.properties.province || d.properties.dpa_despro || d.properties.name || 'Provincia')
+          .on('mouseenter', function () {
+            this.classList.add('active');
+            const provName = this.getAttribute('data-name');
+            const alerts = provinceAlerts[provName] ?? 'N/D';
+            statusEl.textContent = `${provName} - Alertas: ${alerts}`;
+          })
+          .on('mouseleave', function () {
+            this.classList.remove('active');
+            statusEl.textContent = 'Pasa el cursor para ver provincia y alertas.';
+          })
+          .on('click', function (event, d) {
+            const provName = d.properties.province || d.properties.dpa_despro || d.properties.name || 'Provincia';
+            const info = provinceData[provName] || 'Coberturas locales, condiciones laborales y seguridad en proceso de análisis.';
+            openModal(provName, info);
+          });
+
+        // Recentrar el conjunto completo para ocupar el espacio disponible
+        const box = layer.node().getBBox();
+        const tx = (width - box.width) / 2 - box.x;
+        const ty = (height - box.height) / 2 - box.y;
+        layer.attr('transform', `translate(${tx},${ty})`);
+          })
+          .catch(err => {
+            console.error('Error cargando el mapa', err);
+            openModal('No se pudo cargar el mapa', 'Revisa la conexión o el archivo de provincias.');
+          });
+  </script>
+</body>
+</html>

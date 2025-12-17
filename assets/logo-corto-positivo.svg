@@ -1,0 +1,12 @@
+<svg width="220" height="140" viewBox="0 0 220 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .text { font-family: 'Poppins', Arial, sans-serif; font-weight: 700; font-size: 48px; }
+    .corner { stroke: #8E32B7; stroke-width: 6; stroke-linecap: square; }
+  </style>
+  <path class="corner" d="M30 46 H60 M30 46 V76"/>
+  <path class="corner" d="M190 46 H160 M190 46 V76"/>
+  <path class="corner" d="M30 104 H60 M30 74 V104"/>
+  <path class="corner" d="M190 104 H160 M190 74 V104"/>
+  <circle cx="86" cy="82" r="14" fill="#F7E833"/>
+  <text class="text" x="112" y="93" fill="#8E32B7">FM</text>
+</svg>
